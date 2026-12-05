@@ -15,7 +15,8 @@ on:
 permissions:
   contents: write
   issues: write
-  pull-requests: read
+  # GitHub requires PR write permission for CLA prompts and confirmations.
+  pull-requests: write
   statuses: write
 
 # Do not serialize all PRs in a single concurrency group: GitHub can replace a
