@@ -325,6 +325,9 @@ export default function Explorer({
                 <a href="/about/">Sources and data limitations</a>.
               </p>
               <nav aria-label="Browse the directory by subject">
+                <a href={`/year/${options.latestYear}/`}>
+                  {options.latestYear} organizations
+                </a>
                 <a href="/years/">Years</a>
                 <a href="/technologies/">Technologies</a>
                 <a href="/topics/">Topics</a>
