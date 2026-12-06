@@ -181,6 +181,17 @@ html.page-navigating .site-loading {
   animation: loading-screen-reveal 1ms 220ms forwards;
 }
 
+html.organization-view-loading .site-loading {
+  animation: none;
+  opacity: 1;
+  pointer-events: auto;
+  visibility: visible;
+}
+
+.site-loading [hidden] {
+  display: none;
+}
+
 @keyframes loading-screen-reveal {
   to {
     opacity: 1;
@@ -513,6 +524,28 @@ html.page-navigating .site-loading {
   flex: 0 0 auto;
 }
 
+.filter-panel-title h2 {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.filter-section-icon {
+  width: 16px;
+  height: 16px;
+  flex: 0 0 auto;
+  fill: none;
+  stroke: var(--blue-dark);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.8;
+}
+
+.filter-panel-title .filter-section-icon {
+  width: 18px;
+  height: 18px;
+}
+
 .filter-group {
   padding: 16px 18px;
   border-bottom: 1px solid var(--border);
@@ -550,12 +583,6 @@ html.page-navigating .site-loading {
   color: var(--blue-dark);
   font-size: 10px;
   font-weight: 800;
-}
-
-.filter-group-help {
-  margin: -3px 0 7px;
-  color: var(--text-secondary);
-  font-size: 10px;
 }
 
 .filter-option-search {
@@ -1139,11 +1166,12 @@ html.page-navigating .site-loading {
 }
 
 .year-row {
-  display: grid;
-  grid-template-columns: repeat(6, max-content);
+  display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  row-gap: 4px;
+  gap: 4px 12px;
   margin-bottom: 8px;
+  overflow: hidden;
 }
 
 .year-row span,
@@ -1153,10 +1181,21 @@ html.page-navigating .site-loading {
   font-weight: 700;
 }
 
-.year-row span:not(:last-of-type)::after {
-  margin-left: 4px;
+.year-row span {
+  position: relative;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+/* Center separators in each gap; overflow clips them at wrapped line starts. */
+.year-row span + span::before {
+  position: absolute;
+  inset-block-start: 0;
+  inset-inline-end: 100%;
+  width: 12px;
   color: #8a8d91;
   content: '·';
+  text-align: center;
 }
 
 .tag {

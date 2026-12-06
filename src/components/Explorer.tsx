@@ -61,10 +61,14 @@ export default function Explorer({
     }
     window.addEventListener('popstate', syncStateFromUrl);
     setReady(true);
-    document.documentElement.classList.add('page-ready');
-    window.dispatchEvent(new CustomEvent('gsoc:explorer-ready'));
     return () => window.removeEventListener('popstate', syncStateFromUrl);
   }, []);
+
+  useEffect(() => {
+    if (!ready) return;
+    document.documentElement.classList.add('page-ready');
+    window.dispatchEvent(new CustomEvent('gsoc:explorer-ready'));
+  }, [ready]);
 
   useEffect(() => {
     if (!ready) return;
@@ -269,6 +273,7 @@ export default function Explorer({
               <a
                 className="button secondary-button saved-organizations-link"
                 href={shortlistOnly ? '/' : '/shortlist/'}
+                data-organization-view={shortlistOnly ? 'all' : 'saved'}
               >
                 {shortlistOnly ? (
                   <svg

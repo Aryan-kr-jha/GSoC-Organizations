@@ -26,8 +26,49 @@ function toggle<T>(values: T[], value: T): T[] {
     : [...values, value];
 }
 
+const filterIcons = {
+  filters: (
+    <>
+      <path d="M3 7h10m4 0h4M3 17h4m4 0h10" />
+      <circle cx="15" cy="7" r="2" />
+      <circle cx="9" cy="17" r="2" />
+    </>
+  ),
+  quick: <path d="m13 2-10 12h9l-1 8 10-12h-9l1-8Z" />,
+  year: (
+    <>
+      <rect x="4" y="5" width="16" height="16" rx="2" />
+      <path d="M8 3v4m8-4v4M4 11h16M8 15h.01M16 15h.01M8 18h.01M16 18h.01" />
+    </>
+  ),
+  categories: (
+    <>
+      <rect x="3" y="3" width="7" height="7" rx="1" />
+      <rect x="14" y="3" width="7" height="7" rx="1" />
+      <rect x="3" y="14" width="7" height="7" rx="1" />
+      <rect x="14" y="14" width="7" height="7" rx="1" />
+    </>
+  ),
+  technologies: <path d="m8 7-5 5 5 5m8-10 5 5-5 5M14 4l-4 16" />,
+  topics: <path d="M10 3 8 21M16 3l-2 18M4 9h17M3 15h17" />,
+};
+
+function FilterIcon({ name }: { name: keyof typeof filterIcons }) {
+  return (
+    <svg
+      className="filter-section-icon"
+      viewBox="0 0 24 24"
+      aria-hidden="true"
+      focusable="false"
+    >
+      {filterIcons[name]}
+    </svg>
+  );
+}
+
 function FilterGroup({
   title,
+  icon,
   values,
   options,
   onToggle,
@@ -35,6 +76,7 @@ function FilterGroup({
   sortBy = 'frequency',
 }: {
   title: string;
+  icon: keyof typeof filterIcons;
   values: string[];
   options: Option[];
   onToggle: (value: string) => void;
@@ -53,6 +95,7 @@ function FilterGroup({
     <section className="filter-group" aria-labelledby={headingId}>
       <div className="filter-heading">
         <h3 id={headingId}>
+          <FilterIcon name={icon} />
           {title}
           {values.length > 0 && (
             <span className="filter-selected-count">{values.length}</span>
@@ -127,7 +170,10 @@ export default function FilterSidebar({
   return (
     <div className="filters-panel">
       <div className="filter-panel-title">
-        <h2>Filters</h2>
+        <h2>
+          <FilterIcon name="filters" />
+          Filters
+        </h2>
         <div className="filter-panel-actions">
           {selectedFilterCount > 0 && (
             <button
@@ -155,7 +201,10 @@ export default function FilterSidebar({
 
       <section className="filter-group" aria-labelledby="filter-quick">
         <div className="filter-heading">
-          <h3 id="filter-quick">Quick filter</h3>
+          <h3 id="filter-quick">
+            <FilterIcon name="quick" />
+            Quick filter
+          </h3>
           {state.firstTime && (
             <button
               className="text-button"
@@ -169,11 +218,11 @@ export default function FilterSidebar({
         <label className="check-row">
           <input
             type="checkbox"
-            aria-label={`Names first seen in ${options.latestYear}`}
+            aria-label={`First listed in ${options.latestYear}`}
             checked={state.firstTime}
             onChange={() => onChange({ ...state, firstTime: !state.firstTime })}
           />
-          <span>Names first seen in {options.latestYear}</span>
+          <span>First listed in {options.latestYear}</span>
           <small>{options.firstTimeCount.toLocaleString()}</small>
         </label>
       </section>
@@ -181,6 +230,7 @@ export default function FilterSidebar({
       <section className="filter-group" aria-labelledby="filter-year">
         <div className="filter-heading">
           <h3 id="filter-year">
+            <FilterIcon name="year" />
             Participation year
             {state.years.length > 0 && (
               <span className="filter-selected-count">
@@ -198,7 +248,6 @@ export default function FilterSidebar({
             </button>
           )}
         </div>
-        <p className="filter-group-help">Must match every selected year.</p>
         <div className="filter-options compact-options">
           {options.years.map((option) => (
             <label className="check-row" key={option.value}>
@@ -222,6 +271,7 @@ export default function FilterSidebar({
 
       <FilterGroup
         title="Categories"
+        icon="categories"
         values={state.categories}
         options={options.categories}
         sortBy="name"
@@ -232,6 +282,7 @@ export default function FilterSidebar({
       />
       <FilterGroup
         title="Technologies"
+        icon="technologies"
         values={state.technologies}
         options={options.technologies}
         onToggle={(value) =>
@@ -244,6 +295,7 @@ export default function FilterSidebar({
       />
       <FilterGroup
         title="Topics"
+        icon="topics"
         values={state.topics}
         options={options.topics}
         onToggle={(value) =>

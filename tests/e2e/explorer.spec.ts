@@ -1,4 +1,4 @@
-import { expect, test, type Page } from '@playwright/test';
+import { expect, test, type Page, type Route } from '@playwright/test';
 import { readFileSync } from 'node:fs';
 import type { Organization } from '../../src/types';
 const organizations: Organization[] = JSON.parse(
@@ -165,6 +165,98 @@ test('saved organizations persist across reloads and use a separate all-organiza
       name: 'Remove NumFOCUS from saved organizations',
     }),
   ).toBeVisible();
+});
+
+test('keeps the loading screen visible when switching saved and all organizations on slow connections', async ({
+  page,
+}) => {
+  test.setTimeout(45000);
+  await page.addInitScript((slug) => {
+    localStorage.setItem('gsoc-explorer-bookmarks-v1', JSON.stringify([slug]));
+  }, numfocus.slug);
+  await page.goto('/');
+  await ready(page);
+
+  for (const view of ['saved', 'all'] as const) {
+    const path = view === 'saved' ? '/shortlist/' : '/';
+    let releaseHydration = () => {};
+    let hydrationRequested = () => {};
+    const hydrationGate = new Promise<void>((resolve) => {
+      releaseHydration = resolve;
+    });
+    const waitingForHydration = new Promise<void>((resolve) => {
+      hydrationRequested = resolve;
+    });
+    const handler = async (route: Route) => {
+      if (route.request().url().includes('/src/components/Explorer.tsx')) {
+        hydrationRequested();
+        await hydrationGate;
+      }
+      await route.continue();
+    };
+    await page.route('**/*', handler);
+    try {
+      // Let the app's capture listener show the outgoing screen, then hold the
+      // default navigation so Playwright can inspect that document reliably.
+      await page.evaluate(() => {
+        document.addEventListener(
+          'click',
+          (event) => {
+            if (
+              event.target instanceof Element &&
+              event.target.closest('a[data-organization-view]')
+            )
+              event.preventDefault();
+          },
+          { once: true },
+        );
+      });
+      await page
+        .getByRole('link', {
+          name: view === 'saved' ? /Saved organizations/ : 'All organizations',
+        })
+        .click();
+      await expect(page.locator('.site-loading')).toBeVisible();
+      await expect(page.locator('[data-loading-message]')).toHaveText(
+        `Loading ${view} organizations…`,
+      );
+      await page.goto(path, { waitUntil: 'commit' });
+      await waitingForHydration;
+      await expect(page).toHaveURL(new RegExp(`${path}$`));
+      await expect(page.getByTestId('explorer')).toHaveAttribute(
+        'data-ready',
+        'false',
+      );
+      await expect(page.locator('.site-loading')).toBeVisible();
+      await expect(page.locator('#main-content')).toHaveAttribute(
+        'aria-busy',
+        'true',
+      );
+      if (view === 'saved') {
+        await expect(
+          page.getByRole('button', { name: 'Reload page' }),
+        ).toBeVisible({ timeout: 11000 });
+        await expect(page.locator('.site-loading')).toBeVisible();
+      }
+      releaseHydration();
+      await ready(page);
+      await expect(page.locator('.site-loading')).toBeHidden();
+      await expect(page.locator('.org-card')).toHaveCount(
+        view === 'saved' ? 1 : 48,
+      );
+      await expect(page.locator('#main-content')).not.toHaveAttribute(
+        'aria-busy',
+        'true',
+      );
+    } finally {
+      releaseHydration();
+      await page.unrouteAll({ behavior: 'wait' });
+    }
+  }
+  await page.goBack();
+  await ready(page);
+  await expect(page.locator('.site-loading')).toBeHidden();
+  await expect(page.locator('.org-card')).toHaveCount(1);
 });
 
 test('filters annual participation with source-derived counts and clears without leaving the page', async ({
