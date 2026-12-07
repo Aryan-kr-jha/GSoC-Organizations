@@ -1666,5 +1666,31 @@
     ],
     "organizationProfile": "https://github.com/sktime",
     "source": "manual"
+  },
+  "Mautic": {
+    "repositories": [
+      {
+        "label": "Mautic source repository",
+        "url": "https://github.com/mautic/mautic",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/mautic",
+    "source": "manual"
+  },
+  "Graphite": {
+    "repositories": [
+      {
+        "label": "Graphite source repository",
+        "url": "https://github.com/GraphiteEditor/Graphite",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/GraphiteEditor",
+    "source": "manual"
   }
 }
