@@ -1952,5 +1952,31 @@
     ],
     "organizationProfile": "https://github.com/xpra-org",
     "source": "manual"
+  },
+  "Seastar": {
+    "repositories": [
+      {
+        "label": "Seastar source repository",
+        "url": "https://github.com/scylladb/seastar",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/scylladb",
+    "source": "manual"
+  },
+  "languagetool.org": {
+    "repositories": [
+      {
+        "label": "languagetool.org source repository",
+        "url": "https://github.com/languagetool-org/languagetool",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/languagetool-org",
+    "source": "manual"
   }
 }
