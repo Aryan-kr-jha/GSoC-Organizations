@@ -1900,5 +1900,31 @@
     ],
     "organizationProfile": "https://github.com/erlef",
     "source": "manual"
+  },
+  "Embox": {
+    "repositories": [
+      {
+        "label": "Embox source repository",
+        "url": "https://github.com/embox/embox",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/embox",
+    "source": "manual"
+  },
+  "BioGears": {
+    "repositories": [
+      {
+        "label": "BioGears source repository",
+        "url": "https://github.com/BioGearsEngine/core",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/BioGearsEngine",
+    "source": "manual"
   }
 }
