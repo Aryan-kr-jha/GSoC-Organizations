@@ -1431,5 +1431,31 @@
     ],
     "organizationProfile": "https://github.com/isl-org",
     "source": "manual"
+  },
+  "CHIPS Alliance": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/chipsalliance",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/chipsalliance",
+    "source": "manual"
+  },
+  "TianoCore": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/tianocore",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/tianocore",
+    "source": "manual"
   }
 }
