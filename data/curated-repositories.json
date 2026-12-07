@@ -2186,5 +2186,31 @@
     ],
     "organizationProfile": "https://chromium.googlesource.com/",
     "source": "manual"
+  },
+  "QEMU": {
+    "repositories": [
+      {
+        "label": "QEMU source repository",
+        "url": "https://gitlab.com/qemu-project/qemu",
+        "host": "GitLab",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://gitlab.com/qemu-project",
+    "source": "manual"
+  },
+  "libvirt": {
+    "repositories": [
+      {
+        "label": "libvirt source repository",
+        "url": "https://gitlab.com/libvirt/libvirt",
+        "host": "GitLab",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://gitlab.com/libvirt",
+    "source": "manual"
   }
 }
