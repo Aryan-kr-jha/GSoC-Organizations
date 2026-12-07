@@ -1106,5 +1106,31 @@
     ],
     "organizationProfile": "https://github.com/tokio-rs",
     "source": "manual"
+  },
+  "NV Access": {
+    "repositories": [
+      {
+        "label": "NV Access source repository",
+        "url": "https://github.com/nvaccess/nvda",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/nvaccess",
+    "source": "manual"
+  },
+  "phpMyAdmin": {
+    "repositories": [
+      {
+        "label": "phpMyAdmin source repository",
+        "url": "https://github.com/phpmyadmin/phpmyadmin",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/phpmyadmin",
+    "source": "manual"
   }
 }
