@@ -3174,5 +3174,31 @@
     ],
     "organizationProfile": "https://github.com/census-instrumentation",
     "source": "manual"
+  },
+  "Open Roberta": {
+    "repositories": [
+      {
+        "label": "Open Roberta source repository",
+        "url": "https://github.com/OpenRoberta/openroberta-lab",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/OpenRoberta",
+    "source": "manual"
+  },
+  "Inria Foundation": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/sofa-framework",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/sofa-framework",
+    "source": "manual"
   }
 }
