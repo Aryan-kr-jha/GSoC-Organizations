@@ -1640,5 +1640,31 @@
     ],
     "organizationProfile": "https://github.com/JetBrains",
     "source": "manual"
+  },
+  "Cockpit Project": {
+    "repositories": [
+      {
+        "label": "Cockpit Project source repository",
+        "url": "https://github.com/cockpit-project/cockpit",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/cockpit-project",
+    "source": "manual"
+  },
+  "sktime": {
+    "repositories": [
+      {
+        "label": "sktime source repository",
+        "url": "https://github.com/sktime/sktime",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/sktime",
+    "source": "manual"
   }
 }
