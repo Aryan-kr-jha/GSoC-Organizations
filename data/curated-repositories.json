@@ -2992,5 +2992,31 @@
     ],
     "organizationProfile": "https://github.com/ascend4",
     "source": "manual"
+  },
+  "Open Chromosome Collective": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/open2c",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/open2c",
+    "source": "manual"
+  },
+  "City of Boston": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/CityOfBoston",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/CityOfBoston",
+    "source": "manual"
   }
 }
