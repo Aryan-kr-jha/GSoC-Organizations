@@ -924,5 +924,31 @@
     ],
     "organizationProfile": "https://github.com/gvisor",
     "source": "manual"
+  },
+  "Homebrew": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/Homebrew",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/Homebrew",
+    "source": "manual"
+  },
+  "Typelevel": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/typelevel",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/typelevel",
+    "source": "manual"
   }
 }
