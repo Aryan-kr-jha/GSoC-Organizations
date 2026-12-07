@@ -2368,5 +2368,31 @@
     ],
     "organizationProfile": "https://github.com/elm",
     "source": "manual"
+  },
+  "CMU Sphinx": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/cmusphinx",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/cmusphinx",
+    "source": "manual"
+  },
+  "Clojure": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/clojure",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/clojure",
+    "source": "manual"
   }
 }
