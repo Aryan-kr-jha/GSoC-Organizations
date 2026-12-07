@@ -1978,5 +1978,31 @@
     ],
     "organizationProfile": "https://github.com/languagetool-org",
     "source": "manual"
+  },
+  "wxWidgets": {
+    "repositories": [
+      {
+        "label": "wxWidgets source repository",
+        "url": "https://github.com/wxWidgets/wxWidgets",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/wxWidgets",
+    "source": "manual"
+  },
+  "Qubes OS": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/QubesOS",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/QubesOS",
+    "source": "manual"
   }
 }
