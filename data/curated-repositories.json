@@ -1262,5 +1262,31 @@
     ],
     "organizationProfile": "https://github.com/readthedocs",
     "source": "manual"
+  },
+  "OpenWISP": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/openwisp",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/openwisp",
+    "source": "manual"
+  },
+  "BeagleBoard.org": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/beagleboard",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/beagleboard",
+    "source": "manual"
   }
 }
