@@ -3278,5 +3278,31 @@
     ],
     "organizationProfile": "https://github.com/lagadic",
     "source": "manual"
+  },
+  "Apertus Association": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/apertus-open-source-cinema",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/apertus-open-source-cinema",
+    "source": "manual"
+  },
+  "vitrivr": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/vitrivr",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/vitrivr",
+    "source": "manual"
   }
 }
