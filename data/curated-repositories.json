@@ -976,5 +976,31 @@
     ],
     "organizationProfile": "https://github.com/PowerDNS",
     "source": "manual"
+  },
+  "JGraphT": {
+    "repositories": [
+      {
+        "label": "JGraphT source repository",
+        "url": "https://github.com/jgrapht/jgrapht",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/jgrapht",
+    "source": "manual"
+  },
+  "PMD": {
+    "repositories": [
+      {
+        "label": "PMD source repository",
+        "url": "https://github.com/pmd/pmd",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/pmd",
+    "source": "manual"
   }
 }
