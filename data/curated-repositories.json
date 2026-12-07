@@ -2394,5 +2394,31 @@
     ],
     "organizationProfile": "https://github.com/clojure",
     "source": "manual"
+  },
+  "Eclipse Vert.x": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/eclipse-vertx",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/eclipse-vertx",
+    "source": "manual"
+  },
+  "TimVideos.us": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/timvideos",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/timvideos",
+    "source": "manual"
   }
 }
