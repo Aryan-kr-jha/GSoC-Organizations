@@ -898,5 +898,31 @@
     ],
     "organizationProfile": "https://github.com/mlpack",
     "source": "manual"
+  },
+  "Halide": {
+    "repositories": [
+      {
+        "label": "Halide source repository",
+        "url": "https://github.com/halide/Halide",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/halide",
+    "source": "manual"
+  },
+  "gVisor": {
+    "repositories": [
+      {
+        "label": "gVisor source repository",
+        "url": "https://github.com/gvisor/gvisor",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/gvisor",
+    "source": "manual"
   }
 }
