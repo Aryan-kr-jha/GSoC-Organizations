@@ -950,5 +950,31 @@
     ],
     "organizationProfile": "https://github.com/typelevel",
     "source": "manual"
+  },
+  "Netty": {
+    "repositories": [
+      {
+        "label": "Netty source repository",
+        "url": "https://github.com/netty/netty",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/netty",
+    "source": "manual"
+  },
+  "PowerDNS": {
+    "repositories": [
+      {
+        "label": "PowerDNS source repository",
+        "url": "https://github.com/PowerDNS/pdns",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/PowerDNS",
+    "source": "manual"
   }
 }
