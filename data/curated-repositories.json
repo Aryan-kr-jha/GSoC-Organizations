@@ -846,5 +846,31 @@
     ],
     "organizationProfile": "https://github.com/nightwatchjs",
     "source": "manual"
+  },
+  "mypy": {
+    "repositories": [
+      {
+        "label": "mypy source repository",
+        "url": "https://github.com/python/mypy",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/python",
+    "source": "manual"
+  },
+  "webpack": {
+    "repositories": [
+      {
+        "label": "webpack source repository",
+        "url": "https://github.com/webpack/webpack",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/webpack",
+    "source": "manual"
   }
 }
