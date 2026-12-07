@@ -2576,5 +2576,31 @@
     ],
     "organizationProfile": "https://github.com/biolab",
     "source": "manual"
+  },
+  "OpenKeychain (OpenPGP for Android)": {
+    "repositories": [
+      {
+        "label": "OpenKeychain (OpenPGP for Android) source repository",
+        "url": "https://github.com/open-keychain/open-keychain",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/open-keychain",
+    "source": "manual"
+  },
+  "OpenAstronomy": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/OpenAstronomy",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/OpenAstronomy",
+    "source": "manual"
   }
 }
