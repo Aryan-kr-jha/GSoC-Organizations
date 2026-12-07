@@ -1002,5 +1002,31 @@
     ],
     "organizationProfile": "https://github.com/pmd",
     "source": "manual"
+  },
+  "Tarantool": {
+    "repositories": [
+      {
+        "label": "Tarantool source repository",
+        "url": "https://github.com/tarantool/tarantool",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/tarantool",
+    "source": "manual"
+  },
+  "GraphQL Foundation": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/graphql",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/graphql",
+    "source": "manual"
   }
 }
