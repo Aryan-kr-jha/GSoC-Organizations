@@ -2888,5 +2888,31 @@
     ],
     "organizationProfile": "https://github.com/koordinates",
     "source": "manual"
+  },
+  "The ENIGMA Team": {
+    "repositories": [
+      {
+        "label": "The ENIGMA Team source repository",
+        "url": "https://github.com/enigma-dev/enigma-dev",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/enigma-dev",
+    "source": "manual"
+  },
+  "MGGG Redistricting Lab": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/mggg",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/mggg",
+    "source": "manual"
   }
 }
