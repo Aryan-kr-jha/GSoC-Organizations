@@ -3408,5 +3408,31 @@
     ],
     "organizationProfile": "https://github.com/MovingBlocks",
     "source": "manual"
+  },
+  "JSK Robotics Laboratory / The University of Tokyo": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/jsk-ros-pkg",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/jsk-ros-pkg",
+    "source": "manual"
+  },
+  "jQuery Foundation": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/jquery",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/jquery",
+    "source": "manual"
   }
 }
