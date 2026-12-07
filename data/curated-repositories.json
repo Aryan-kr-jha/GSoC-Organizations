@@ -2914,5 +2914,31 @@
     ],
     "organizationProfile": "https://github.com/mggg",
     "source": "manual"
+  },
+  "Orcasound": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/orcasound",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/orcasound",
+    "source": "manual"
+  },
+  "caMicroscope": {
+    "repositories": [
+      {
+        "label": "caMicroscope source repository",
+        "url": "https://github.com/camicroscope/caMicroscope",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/camicroscope",
+    "source": "manual"
   }
 }
