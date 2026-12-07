@@ -2160,5 +2160,31 @@
     ],
     "organizationProfile": "https://github.com/gpac",
     "source": "manual"
+  },
+  "Wireshark": {
+    "repositories": [
+      {
+        "label": "Wireshark source repository",
+        "url": "https://gitlab.com/wireshark/wireshark",
+        "host": "GitLab",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://gitlab.com/wireshark",
+    "source": "manual"
+  },
+  "Chromium": {
+    "repositories": [
+      {
+        "label": "Chromium source repository",
+        "url": "https://chromium.googlesource.com/chromium/src/",
+        "host": "Self-hosted Git",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://chromium.googlesource.com/",
+    "source": "manual"
   }
 }
