@@ -2212,5 +2212,31 @@
     ],
     "organizationProfile": "https://gitlab.com/libvirt",
     "source": "manual"
+  },
+  "Buildroot": {
+    "repositories": [
+      {
+        "label": "Buildroot source repository",
+        "url": "https://gitlab.com/buildroot.org/buildroot",
+        "host": "GitLab",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://gitlab.com/buildroot.org",
+    "source": "manual"
+  },
+  "The ns-3 Network Simulator Project": {
+    "repositories": [
+      {
+        "label": "The ns-3 Network Simulator Project source repository",
+        "url": "https://gitlab.com/nsnam/ns-3-dev",
+        "host": "GitLab",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://gitlab.com/nsnam",
+    "source": "manual"
   }
 }
