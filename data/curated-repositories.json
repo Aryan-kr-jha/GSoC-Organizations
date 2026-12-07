@@ -787,5 +787,38 @@
     ],
     "organizationProfile": "https://github.com/llvm",
     "source": "manual"
+  },
+  "TensorFlow": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/tensorflow",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      },
+      {
+        "label": "Core framework source",
+        "url": "https://github.com/tensorflow/tensorflow",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/tensorflow",
+    "source": "manual"
+  },
+  "Electron": {
+    "repositories": [
+      {
+        "label": "Electron source repository",
+        "url": "https://github.com/electron/electron",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/electron",
+    "source": "manual"
   }
 }
