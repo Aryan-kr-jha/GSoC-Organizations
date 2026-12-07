@@ -1054,5 +1054,31 @@
     ],
     "organizationProfile": "https://github.com/openfoodfacts",
     "source": "manual"
+  },
+  "FRRouting": {
+    "repositories": [
+      {
+        "label": "FRRouting source repository",
+        "url": "https://github.com/FRRouting/frr",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/FRRouting",
+    "source": "manual"
+  },
+  "Casbin": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/casbin",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/casbin",
+    "source": "manual"
   }
 }
