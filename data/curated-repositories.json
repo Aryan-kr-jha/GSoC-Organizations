@@ -2732,5 +2732,31 @@
     ],
     "organizationProfile": "https://github.com/celluloid",
     "source": "manual"
+  },
+  "The OpenROAD Initiative": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/The-OpenROAD-Project",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/The-OpenROAD-Project",
+    "source": "manual"
+  },
+  "Learning Unlimited": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/learning-unlimited",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/learning-unlimited",
+    "source": "manual"
   }
 }
