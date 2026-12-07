@@ -2134,5 +2134,31 @@
     ],
     "organizationProfile": "https://github.com/performancecopilot",
     "source": "manual"
+  },
+  "Mobile Robot Programming Toolkit (MRPT)": {
+    "repositories": [
+      {
+        "label": "Mobile Robot Programming Toolkit (MRPT) source repository",
+        "url": "https://github.com/MRPT/mrpt",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/MRPT",
+    "source": "manual"
+  },
+  "GPAC": {
+    "repositories": [
+      {
+        "label": "GPAC source repository",
+        "url": "https://github.com/gpac/gpac",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/gpac",
+    "source": "manual"
   }
 }
