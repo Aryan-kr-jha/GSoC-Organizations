@@ -2784,5 +2784,31 @@
     ],
     "organizationProfile": "https://github.com/OneBusAway",
     "source": "manual"
+  },
+  "Open Science Labs": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/opensciencelabs",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/opensciencelabs",
+    "source": "manual"
+  },
+  "Jina AI": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/jina-ai",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/jina-ai",
+    "source": "manual"
   }
 }
