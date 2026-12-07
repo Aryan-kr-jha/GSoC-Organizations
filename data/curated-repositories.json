@@ -3200,5 +3200,31 @@
     ],
     "organizationProfile": "https://github.com/sofa-framework",
     "source": "manual"
+  },
+  "Free UK Genealogy": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/FreeUKGen",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/FreeUKGen",
+    "source": "manual"
+  },
+  "Eta": {
+    "repositories": [
+      {
+        "label": "Eta source repository",
+        "url": "https://github.com/typelead/eta",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/typelead",
+    "source": "manual"
   }
 }
