@@ -3252,5 +3252,31 @@
     ],
     "organizationProfile": "https://github.com/zenodo",
     "source": "manual"
+  },
+  "WorldBrain.io - Verifying the Internet": {
+    "repositories": [
+      {
+        "label": "WorldBrain.io - Verifying the Internet source repository",
+        "url": "https://github.com/WorldBrain/Memex",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/WorldBrain",
+    "source": "manual"
+  },
+  "ViSP": {
+    "repositories": [
+      {
+        "label": "ViSP source repository",
+        "url": "https://github.com/lagadic/visp",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/lagadic",
+    "source": "manual"
   }
 }
