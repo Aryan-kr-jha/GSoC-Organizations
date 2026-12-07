@@ -1184,5 +1184,31 @@
     ],
     "organizationProfile": "https://github.com/gnuradio",
     "source": "manual"
+  },
+  "gRPC": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/grpc",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/grpc",
+    "source": "manual"
+  },
+  "Rizin": {
+    "repositories": [
+      {
+        "label": "Rizin source repository",
+        "url": "https://github.com/rizinorg/rizin",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/rizinorg",
+    "source": "manual"
   }
 }
