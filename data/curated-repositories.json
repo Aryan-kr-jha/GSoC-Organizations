@@ -2498,5 +2498,31 @@
     ],
     "organizationProfile": "https://github.com/publiclab",
     "source": "manual"
+  },
+  "Plone Foundation": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/plone",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/plone",
+    "source": "manual"
+  },
+  "PLASMA-UMass": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/plasma-umass",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/plasma-umass",
+    "source": "manual"
   }
 }
