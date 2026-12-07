@@ -3382,5 +3382,31 @@
     ],
     "organizationProfile": "https://github.com/SciRuby",
     "source": "manual"
+  },
+  "Radare": {
+    "repositories": [
+      {
+        "label": "Radare source repository",
+        "url": "https://github.com/radareorg/radare2",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/radareorg",
+    "source": "manual"
+  },
+  "The Terasology Foundation": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/MovingBlocks",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/MovingBlocks",
+    "source": "manual"
   }
 }
