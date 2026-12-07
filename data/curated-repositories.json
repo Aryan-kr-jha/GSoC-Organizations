@@ -1692,5 +1692,31 @@
     ],
     "organizationProfile": "https://github.com/GraphiteEditor",
     "source": "manual"
+  },
+  "OpenMS": {
+    "repositories": [
+      {
+        "label": "OpenMS source repository",
+        "url": "https://github.com/OpenMS/OpenMS",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/OpenMS",
+    "source": "manual"
+  },
+  "CCExtractor Development": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/CCExtractor",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/CCExtractor",
+    "source": "manual"
   }
 }
