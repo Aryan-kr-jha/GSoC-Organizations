@@ -1561,5 +1561,18 @@
     ],
     "organizationProfile": "https://github.com/AOSSIE-Org",
     "source": "manual"
+  },
+  "coreboot": {
+    "repositories": [
+      {
+        "label": "coreboot source repository (read-only mirror)",
+        "url": "https://github.com/coreboot/coreboot",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/coreboot",
+    "source": "manual"
   }
 }
