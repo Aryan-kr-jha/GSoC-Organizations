@@ -872,5 +872,31 @@
     ],
     "organizationProfile": "https://github.com/webpack",
     "source": "manual"
+  },
+  "OpenRefine": {
+    "repositories": [
+      {
+        "label": "OpenRefine source repository",
+        "url": "https://github.com/OpenRefine/OpenRefine",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/OpenRefine",
+    "source": "manual"
+  },
+  "mlpack": {
+    "repositories": [
+      {
+        "label": "mlpack source repository",
+        "url": "https://github.com/mlpack/mlpack",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/mlpack",
+    "source": "manual"
   }
 }
