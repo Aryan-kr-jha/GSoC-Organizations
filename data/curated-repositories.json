@@ -1132,5 +1132,31 @@
     ],
     "organizationProfile": "https://github.com/phpmyadmin",
     "source": "manual"
+  },
+  "MariaDB": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/MariaDB",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/MariaDB",
+    "source": "manual"
+  },
+  "Matrix.org": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/matrix-org",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/matrix-org",
+    "source": "manual"
   }
 }
