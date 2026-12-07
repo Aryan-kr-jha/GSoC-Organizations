@@ -21,16 +21,7 @@
   <a href="https://github.com/rohanmalhotracodes/GSoC-Organizations/graphs/contributors"><img src="https://img.shields.io/github/contributors/rohanmalhotracodes/GSoC-Organizations?style=flat&amp;color=f5a800" alt="GitHub contributors"></a>
   <a href="https://github.com/rohanmalhotracodes/GSoC-Organizations/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/rohanmalhotracodes/GSoC-Organizations/ci.yml?branch=main&amp;style=flat&amp;label=CI" alt="CI status on main"></a>
   <a href="./LICENSE"><img src="https://img.shields.io/badge/license-AGPL--3.0--only-f5a800?style=flat" alt="License: AGPL-3.0-only"></a>
-  <a href="https://github.com/rohanmalhotracodes/GSoC-Organizations"><img src="https://hits.sh/github.com/rohanmalhotracodes/GSoC-Organizations/blob/main/README.md.svg?style=flat&amp;label=README%20views&amp;color=f5a800" alt="README badge views"></a>
-</p>
 
-<p align="center">
-  <a href="https://gsocorganizations.xyz/"><strong>Explore the website</strong></a>
-  · <a href="#interface">Screenshots</a>
-  · <a href="#run-locally">Run locally</a>
-  · <a href="./CONTRIBUTING.md">Contribute</a>
-  · <a href="#data-provenance-and-acknowledgment">Data provenance</a>
-</p>
 
 ## About
 
