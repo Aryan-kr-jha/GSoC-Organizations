@@ -2758,5 +2758,31 @@
     ],
     "organizationProfile": "https://github.com/learning-unlimited",
     "source": "manual"
+  },
+  "SW360": {
+    "repositories": [
+      {
+        "label": "SW360 source repository",
+        "url": "https://github.com/eclipse-sw360/sw360",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/eclipse-sw360",
+    "source": "manual"
+  },
+  "Open Transit Software Foundation": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/OneBusAway",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/OneBusAway",
+    "source": "manual"
   }
 }
