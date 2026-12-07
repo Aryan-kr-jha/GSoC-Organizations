@@ -1236,5 +1236,31 @@
     ],
     "organizationProfile": "https://github.com/hazelcast",
     "source": "manual"
+  },
+  "Swift": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/swiftlang",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/swiftlang",
+    "source": "manual"
+  },
+  "Read the Docs": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/readthedocs",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/readthedocs",
+    "source": "manual"
   }
 }
