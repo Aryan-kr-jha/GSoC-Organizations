@@ -2238,5 +2238,31 @@
     ],
     "organizationProfile": "https://gitlab.com/nsnam",
     "source": "manual"
+  },
+  "Libre Space Foundation": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://gitlab.com/librespacefoundation",
+        "host": "GitLab",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://gitlab.com/librespacefoundation",
+    "source": "manual"
+  },
+  "Creative Commons": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/creativecommons",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/creativecommons",
+    "source": "manual"
   }
 }
