@@ -1509,5 +1509,31 @@
     ],
     "organizationProfile": "https://github.com/OpenHMD",
     "source": "manual"
+  },
+  "Mathesar": {
+    "repositories": [
+      {
+        "label": "Mathesar source repository",
+        "url": "https://github.com/mathesar-foundation/mathesar",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/mathesar-foundation",
+    "source": "manual"
+  },
+  "MZmine": {
+    "repositories": [
+      {
+        "label": "MZmine source repository",
+        "url": "https://github.com/mzmine/mzmine",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/mzmine",
+    "source": "manual"
   }
 }
