@@ -2472,5 +2472,31 @@
     ],
     "organizationProfile": "https://github.com/RedHenLab",
     "source": "manual"
+  },
+  "PRISM Model Checker": {
+    "repositories": [
+      {
+        "label": "PRISM Model Checker source repository",
+        "url": "https://github.com/prismmodelchecker/prism",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/prismmodelchecker",
+    "source": "manual"
+  },
+  "Public Lab": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/publiclab",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/publiclab",
+    "source": "manual"
   }
 }
