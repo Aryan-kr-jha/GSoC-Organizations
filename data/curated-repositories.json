@@ -2446,5 +2446,31 @@
     ],
     "organizationProfile": "https://github.com/syslog-ng",
     "source": "manual"
+  },
+  "Apertium": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/apertium",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/apertium",
+    "source": "manual"
+  },
+  "Red Hen Lab": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/RedHenLab",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/RedHenLab",
+    "source": "manual"
   }
 }
