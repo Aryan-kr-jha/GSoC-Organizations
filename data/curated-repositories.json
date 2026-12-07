@@ -1848,5 +1848,31 @@
     ],
     "organizationProfile": "https://github.com/PointCloudLibrary",
     "source": "manual"
+  },
+  "OpenMined": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/OpenMined",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/OpenMined",
+    "source": "manual"
+  },
+  "Kubeflow": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/kubeflow",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/kubeflow",
+    "source": "manual"
   }
 }
