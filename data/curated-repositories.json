@@ -1457,5 +1457,31 @@
     ],
     "organizationProfile": "https://github.com/tianocore",
     "source": "manual"
+  },
+  "Machine Learning for Science (ML4SCI)": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/ML4SCI",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/ML4SCI",
+    "source": "manual"
+  },
+  "Percona": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/percona",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/percona",
+    "source": "manual"
   }
 }
