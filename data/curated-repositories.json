@@ -2316,5 +2316,31 @@
     ],
     "organizationProfile": "https://github.com/ucscXena",
     "source": "manual"
+  },
+  "Pharo Consortium": {
+    "repositories": [
+      {
+        "label": "Pharo Consortium source repository",
+        "url": "https://github.com/pharo-project/pharo",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/pharo-project",
+    "source": "manual"
+  },
+  "oVirt": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/oVirt",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/oVirt",
+    "source": "manual"
   }
 }
