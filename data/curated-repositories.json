@@ -2550,5 +2550,31 @@
     ],
     "organizationProfile": "https://github.com/owncloud",
     "source": "manual"
+  },
+  "OSU Open Source Lab": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/osuosl",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/osuosl",
+    "source": "manual"
+  },
+  "Orange – Data Mining Fruitful & Fun": {
+    "repositories": [
+      {
+        "label": "Orange – Data Mining Fruitful & Fun source repository",
+        "url": "https://github.com/biolab/orange3",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/biolab",
+    "source": "manual"
   }
 }
