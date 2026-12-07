@@ -2082,5 +2082,31 @@
     ],
     "organizationProfile": "https://github.com/babel",
     "source": "manual"
+  },
+  "ArduPilot": {
+    "repositories": [
+      {
+        "label": "ArduPilot source repository",
+        "url": "https://github.com/ArduPilot/ardupilot",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/ArduPilot",
+    "source": "manual"
+  },
+  "appleseed": {
+    "repositories": [
+      {
+        "label": "appleseed source repository",
+        "url": "https://github.com/appleseedhq/appleseed",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/appleseedhq",
+    "source": "manual"
   }
 }
