@@ -3356,5 +3356,31 @@
     ],
     "organizationProfile": "https://github.com/scorelab",
     "source": "manual"
+  },
+  "Shogun": {
+    "repositories": [
+      {
+        "label": "Shogun source repository",
+        "url": "https://github.com/shogun-toolbox/shogun",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/shogun-toolbox",
+    "source": "manual"
+  },
+  "Ruby Science Foundation": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/SciRuby",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/SciRuby",
+    "source": "manual"
   }
 }
