@@ -1483,5 +1483,31 @@
     ],
     "organizationProfile": "https://github.com/percona",
     "source": "manual"
+  },
+  "OpenEMR": {
+    "repositories": [
+      {
+        "label": "OpenEMR source repository",
+        "url": "https://github.com/openemr/openemr",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/openemr",
+    "source": "manual"
+  },
+  "OpenHMD": {
+    "repositories": [
+      {
+        "label": "OpenHMD source repository",
+        "url": "https://github.com/OpenHMD/OpenHMD",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/OpenHMD",
+    "source": "manual"
   }
 }
