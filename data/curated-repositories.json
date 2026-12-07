@@ -1405,5 +1405,31 @@
     ],
     "organizationProfile": "https://github.com/openclimatefix",
     "source": "manual"
+  },
+  "Meshery": {
+    "repositories": [
+      {
+        "label": "Meshery source repository",
+        "url": "https://github.com/meshery/meshery",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/meshery",
+    "source": "manual"
+  },
+  "Open3D team": {
+    "repositories": [
+      {
+        "label": "Open3D team source repository",
+        "url": "https://github.com/isl-org/Open3D",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/isl-org",
+    "source": "manual"
   }
 }
