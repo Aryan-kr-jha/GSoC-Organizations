@@ -2602,5 +2602,31 @@
     ],
     "organizationProfile": "https://github.com/OpenAstronomy",
     "source": "manual"
+  },
+  "Open Ephys": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/open-ephys",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/open-ephys",
+    "source": "manual"
+  },
+  "Open Chemistry": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/OpenChemistry",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/OpenChemistry",
+    "source": "manual"
   }
 }
