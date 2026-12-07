@@ -774,5 +774,18 @@
     ],
     "organizationProfile": "https://github.com/OSGeo",
     "source": "manual"
+  },
+  "LLVM Compiler Infrastructure": {
+    "repositories": [
+      {
+        "label": "LLVM source repository",
+        "url": "https://github.com/llvm/llvm-project",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/llvm",
+    "source": "manual"
   }
 }
