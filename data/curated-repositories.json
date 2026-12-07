@@ -820,5 +820,31 @@
     ],
     "organizationProfile": "https://github.com/electron",
     "source": "manual"
+  },
+  "Apache DataFusion": {
+    "repositories": [
+      {
+        "label": "Apache DataFusion source repository",
+        "url": "https://github.com/apache/datafusion",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/apache",
+    "source": "manual"
+  },
+  "Nightwatch.js": {
+    "repositories": [
+      {
+        "label": "Nightwatch.js source repository",
+        "url": "https://github.com/nightwatchjs/nightwatch",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/nightwatchjs",
+    "source": "manual"
   }
 }
