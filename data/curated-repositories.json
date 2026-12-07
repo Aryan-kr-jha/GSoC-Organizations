@@ -2342,5 +2342,31 @@
     ],
     "organizationProfile": "https://github.com/oVirt",
     "source": "manual"
+  },
+  "SPDX": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/spdx",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/spdx",
+    "source": "manual"
+  },
+  "Elm Software Foundation": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/elm",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/elm",
+    "source": "manual"
   }
 }
