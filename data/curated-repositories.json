@@ -1796,5 +1796,31 @@
     ],
     "organizationProfile": "https://github.com/owid",
     "source": "manual"
+  },
+  "moja global": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/moja-global",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/moja-global",
+    "source": "manual"
+  },
+  "React Native Elements": {
+    "repositories": [
+      {
+        "label": "React Native Elements source repository",
+        "url": "https://github.com/react-native-elements/react-native-elements",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/react-native-elements",
+    "source": "manual"
   }
 }
