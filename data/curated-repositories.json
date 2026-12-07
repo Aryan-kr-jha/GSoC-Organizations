@@ -2940,5 +2940,31 @@
     ],
     "organizationProfile": "https://github.com/camicroscope",
     "source": "manual"
+  },
+  "Keptn": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/keptn",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/keptn",
+    "source": "manual"
+  },
+  "BuildmLearn": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/BuildmLearn",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/BuildmLearn",
+    "source": "manual"
   }
 }
