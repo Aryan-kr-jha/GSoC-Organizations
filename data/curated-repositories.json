@@ -2810,5 +2810,31 @@
     ],
     "organizationProfile": "https://github.com/jina-ai",
     "source": "manual"
+  },
+  "libssh": {
+    "repositories": [
+      {
+        "label": "libssh source repository",
+        "url": "https://gitlab.com/libssh/libssh-mirror",
+        "host": "GitLab",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://gitlab.com/libssh",
+    "source": "manual"
+  },
+  "LibreHealth": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://gitlab.com/librehealth",
+        "host": "GitLab",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://gitlab.com/librehealth",
+    "source": "manual"
   }
 }
