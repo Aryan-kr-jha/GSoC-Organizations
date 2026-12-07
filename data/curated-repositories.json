@@ -2654,5 +2654,31 @@
     ],
     "organizationProfile": "https://github.com/mozilla",
     "source": "manual"
+  },
+  "ModSecurity": {
+    "repositories": [
+      {
+        "label": "ModSecurity source repository",
+        "url": "https://github.com/owasp-modsecurity/ModSecurity",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/owasp-modsecurity",
+    "source": "manual"
+  },
+  "lowRISC": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/lowRISC",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/lowRISC",
+    "source": "manual"
   }
 }
