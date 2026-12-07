@@ -3018,5 +3018,31 @@
     ],
     "organizationProfile": "https://github.com/CityOfBoston",
     "source": "manual"
+  },
+  "Scalable Parallel Computing Laboratory": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/spcl",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/spcl",
+    "source": "manual"
+  },
+  "Stratosphere Laboratory, Czech Technical University in Prague": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/stratosphereips",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/stratosphereips",
+    "source": "manual"
   }
 }
