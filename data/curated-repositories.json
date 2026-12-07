@@ -2524,5 +2524,31 @@
     ],
     "organizationProfile": "https://github.com/plasma-umass",
     "source": "manual"
+  },
+  "OWASP Foundation": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/OWASP",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/OWASP",
+    "source": "manual"
+  },
+  "ownCloud": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/owncloud",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/owncloud",
+    "source": "manual"
   }
 }
