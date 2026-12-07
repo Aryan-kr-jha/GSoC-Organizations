@@ -2862,5 +2862,31 @@
     ],
     "organizationProfile": "https://github.com/boa-dev",
     "source": "manual"
+  },
+  "Center for Translational Data Science": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/uc-cdis",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/uc-cdis",
+    "source": "manual"
+  },
+  "Kart Project": {
+    "repositories": [
+      {
+        "label": "Kart Project source repository",
+        "url": "https://github.com/koordinates/kart",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/koordinates",
+    "source": "manual"
   }
 }
