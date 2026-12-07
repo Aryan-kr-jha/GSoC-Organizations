@@ -2290,5 +2290,31 @@
     ],
     "organizationProfile": "https://github.com/elastic",
     "source": "manual"
+  },
+  "MacPorts": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/macports",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/macports",
+    "source": "manual"
+  },
+  "UCSC Xena": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/ucscXena",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/ucscXena",
+    "source": "manual"
   }
 }
