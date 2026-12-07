@@ -3070,5 +3070,31 @@
     ],
     "organizationProfile": "https://github.com/f4pga",
     "source": "manual"
+  },
+  "Salesforce": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/salesforce",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/salesforce",
+    "source": "manual"
+  },
+  "Project PANOPTES": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/panoptes",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/panoptes",
+    "source": "manual"
   }
 }
