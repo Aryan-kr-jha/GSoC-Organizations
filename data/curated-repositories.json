@@ -1770,5 +1770,31 @@
     ],
     "organizationProfile": "https://github.com/eunomia-bpf",
     "source": "manual"
+  },
+  "RADAR-base": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/RADAR-base",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/RADAR-base",
+    "source": "manual"
+  },
+  "Our World In Data": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/owid",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/owid",
+    "source": "manual"
   }
 }
