@@ -1210,5 +1210,31 @@
     ],
     "organizationProfile": "https://github.com/rizinorg",
     "source": "manual"
+  },
+  "Probot": {
+    "repositories": [
+      {
+        "label": "Probot source repository",
+        "url": "https://github.com/probot/probot",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/probot",
+    "source": "manual"
+  },
+  "Hazelcast": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/hazelcast",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/hazelcast",
+    "source": "manual"
   }
 }
