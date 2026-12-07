@@ -2680,5 +2680,31 @@
     ],
     "organizationProfile": "https://github.com/lowRISC",
     "source": "manual"
+  },
+  "Moodle": {
+    "repositories": [
+      {
+        "label": "Moodle source repository",
+        "url": "https://github.com/moodle/moodle",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/moodle",
+    "source": "manual"
+  },
+  "INCF": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/INCF",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/INCF",
+    "source": "manual"
   }
 }
