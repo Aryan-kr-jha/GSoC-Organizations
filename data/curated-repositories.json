@@ -3226,5 +3226,31 @@
     ],
     "organizationProfile": "https://github.com/typelead",
     "source": "manual"
+  },
+  "Earth Science Information Partners": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/ESIPFed",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/ESIPFed",
+    "source": "manual"
+  },
+  "Zenodo": {
+    "repositories": [
+      {
+        "label": "Zenodo source repository",
+        "url": "https://github.com/zenodo/zenodo-rdm",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/zenodo",
+    "source": "manual"
   }
 }
