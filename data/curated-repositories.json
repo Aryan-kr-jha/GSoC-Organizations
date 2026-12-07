@@ -2056,5 +2056,31 @@
     ],
     "organizationProfile": "https://github.com/beeware",
     "source": "manual"
+  },
+  "Bazel": {
+    "repositories": [
+      {
+        "label": "Bazel source repository",
+        "url": "https://github.com/bazelbuild/bazel",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/bazelbuild",
+    "source": "manual"
+  },
+  "Babel": {
+    "repositories": [
+      {
+        "label": "Babel source repository",
+        "url": "https://github.com/babel/babel",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/babel",
+    "source": "manual"
   }
 }
