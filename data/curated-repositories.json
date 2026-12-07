@@ -2966,5 +2966,31 @@
     ],
     "organizationProfile": "https://github.com/BuildmLearn",
     "source": "manual"
+  },
+  "Beam Community": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/beamcommunity",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/beamcommunity",
+    "source": "manual"
+  },
+  "ASCEND": {
+    "repositories": [
+      {
+        "label": "ASCEND source repository",
+        "url": "https://github.com/ascend4/ascend4",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/ascend4",
+    "source": "manual"
   }
 }
