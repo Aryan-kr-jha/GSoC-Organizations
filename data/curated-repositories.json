@@ -3304,5 +3304,31 @@
     ],
     "organizationProfile": "https://github.com/vitrivr",
     "source": "manual"
+  },
+  "Unitex/GramLab": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/UnitexGramLab",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/UnitexGramLab",
+    "source": "manual"
+  },
+  "The Honeynet Project": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/honeynet",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/honeynet",
+    "source": "manual"
   }
 }
