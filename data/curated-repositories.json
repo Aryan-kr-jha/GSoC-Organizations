@@ -2420,5 +2420,31 @@
     ],
     "organizationProfile": "https://github.com/timvideos",
     "source": "manual"
+  },
+  "The Monarch Initiative": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/monarch-initiative",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/monarch-initiative",
+    "source": "manual"
+  },
+  "syslog-ng": {
+    "repositories": [
+      {
+        "label": "syslog-ng source repository",
+        "url": "https://github.com/syslog-ng/syslog-ng",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/syslog-ng",
+    "source": "manual"
   }
 }
