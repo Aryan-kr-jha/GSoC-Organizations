@@ -2264,5 +2264,31 @@
     ],
     "organizationProfile": "https://github.com/creativecommons",
     "source": "manual"
+  },
+  "Developers Italia": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/italia",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/italia",
+    "source": "manual"
+  },
+  "Elastic": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/elastic",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/elastic",
+    "source": "manual"
   }
 }
