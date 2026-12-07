@@ -1080,5 +1080,31 @@
     ],
     "organizationProfile": "https://github.com/casbin",
     "source": "manual"
+  },
+  "Arduino": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/arduino",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/arduino",
+    "source": "manual"
+  },
+  "Tokio": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/tokio-rs",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/tokio-rs",
+    "source": "manual"
   }
 }
