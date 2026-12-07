@@ -2836,5 +2836,31 @@
     ],
     "organizationProfile": "https://gitlab.com/librehealth",
     "source": "manual"
+  },
+  "Conversations.im": {
+    "repositories": [
+      {
+        "label": "Conversations.im source repository",
+        "url": "https://codeberg.org/iNPUTmice/Conversations",
+        "host": "Codeberg",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://codeberg.org/iNPUTmice",
+    "source": "manual"
+  },
+  "Boa": {
+    "repositories": [
+      {
+        "label": "Boa source repository",
+        "url": "https://github.com/boa-dev/boa",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/boa-dev",
+    "source": "manual"
   }
 }
