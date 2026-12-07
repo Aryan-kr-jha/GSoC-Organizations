@@ -3460,5 +3460,1838 @@
     ],
     "organizationProfile": "https://github.com/dhis2",
     "source": "manual"
+  },
+  "Accord Project": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/accordproject",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/accordproject",
+    "source": "manual"
+  },
+  "afl++": {
+    "repositories": [
+      {
+        "label": "afl++ source repository",
+        "url": "https://github.com/AFLplusplus/AFLplusplus",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/AFLplusplus",
+    "source": "manual"
+  },
+  "AFLplusplus": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/AFLplusplus",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/AFLplusplus",
+    "source": "manual"
+  },
+  "aimacode": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/aimacode",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/aimacode",
+    "source": "manual"
+  },
+  "Alaska": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/uaanchorage",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/uaanchorage",
+    "source": "manual"
+  },
+  "Android Graphics Tools Team": {
+    "repositories": [
+      {
+        "label": "Android Graphics Tools Team source repository",
+        "url": "https://github.com/google/graphicsfuzz",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/google",
+    "source": "manual"
+  },
+  "AnkiDroid": {
+    "repositories": [
+      {
+        "label": "AnkiDroid source repository",
+        "url": "https://github.com/ankidroid/Anki-Android",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/ankidroid",
+    "source": "manual"
+  },
+  "API Dash": {
+    "repositories": [
+      {
+        "label": "API Dash source repository",
+        "url": "https://github.com/foss42/apidash",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/foss42",
+    "source": "manual"
+  },
+  "AsyncAPI": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/asyncapi",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/asyncapi",
+    "source": "manual"
+  },
+  "Biomedical Informatics, Emory University": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/sharmalab",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/sharmalab",
+    "source": "manual"
+  },
+  "Boston University / XIA": {
+    "repositories": [
+      {
+        "label": "Boston University / XIA source repository",
+        "url": "https://github.com/AltraMayor/XIA-for-Linux",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/AltraMayor",
+    "source": "manual"
+  },
+  "Carbon Language": {
+    "repositories": [
+      {
+        "label": "Carbon Language source repository",
+        "url": "https://github.com/carbon-language/carbon-lang",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/carbon-language",
+    "source": "manual"
+  },
+  "cBioPortal for Cancer Genomics": {
+    "repositories": [
+      {
+        "label": "cBioPortal for Cancer Genomics source repository",
+        "url": "https://github.com/cBioPortal/cbioportal",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/cBioPortal",
+    "source": "manual"
+  },
+  "CGAL Project": {
+    "repositories": [
+      {
+        "label": "CGAL Project source repository",
+        "url": "https://github.com/CGAL/cgal",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/CGAL",
+    "source": "manual"
+  },
+  "CHAOSS": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/chaoss",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/chaoss",
+    "source": "manual"
+  },
+  "CHAOSS Project": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/chaoss",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/chaoss",
+    "source": "manual"
+  },
+  "CHAOSS: Community Health Analytics Open Source Software": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/chaoss",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/chaoss",
+    "source": "manual"
+  },
+  "Checker Framework": {
+    "repositories": [
+      {
+        "label": "Checker Framework source repository",
+        "url": "https://github.com/typetools/checker-framework",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/typetools",
+    "source": "manual"
+  },
+  "checkstyle": {
+    "repositories": [
+      {
+        "label": "checkstyle source repository",
+        "url": "https://github.com/checkstyle/checkstyle",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/checkstyle",
+    "source": "manual"
+  },
+  "CircuitVerse.org": {
+    "repositories": [
+      {
+        "label": "CircuitVerse.org source repository",
+        "url": "https://github.com/CircuitVerse/CircuitVerse",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/CircuitVerse",
+    "source": "manual"
+  },
+  "Cloud Native Computing Foundation (CNCF)": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/cncf",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/cncf",
+    "source": "manual"
+  },
+  "CloudCV": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/Cloud-CV",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/Cloud-CV",
+    "source": "manual"
+  },
+  "CNCF": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/cncf",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/cncf",
+    "source": "manual"
+  },
+  "CRIU": {
+    "repositories": [
+      {
+        "label": "CRIU source repository",
+        "url": "https://github.com/checkpoint-restore/criu",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/checkpoint-restore",
+    "source": "manual"
+  },
+  "CRIU (Checkpoint/Restore in User-space)": {
+    "repositories": [
+      {
+        "label": "CRIU (Checkpoint/Restore in User-space) source repository",
+        "url": "https://github.com/checkpoint-restore/criu",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/checkpoint-restore",
+    "source": "manual"
+  },
+  "Cuneiform Digital Library Initiative (CDLI)": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://gitlab.com/cdli",
+        "host": "GitLab",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://gitlab.com/cdli",
+    "source": "manual"
+  },
+  "D Foundation": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/dlang",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/dlang",
+    "source": "manual"
+  },
+  "D Language Foundation": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/dlang",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/dlang",
+    "source": "manual"
+  },
+  "D Programming Language": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/dlang",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/dlang",
+    "source": "manual"
+  },
+  "Dart": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/dart-lang",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/dart-lang",
+    "source": "manual"
+  },
+  "DeepChem": {
+    "repositories": [
+      {
+        "label": "DeepChem source repository",
+        "url": "https://github.com/deepchem/deepchem",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/deepchem",
+    "source": "manual"
+  },
+  "Department of Biomedical Informatics (BMI), Emory University School of Medicine": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/NISYSLAB",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/NISYSLAB",
+    "source": "manual"
+  },
+  "Department of Biomedical Informatics, Emory University": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/NISYSLAB",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/NISYSLAB",
+    "source": "manual"
+  },
+  "Django Software Foundation": {
+    "repositories": [
+      {
+        "label": "Django Software Foundation source repository",
+        "url": "https://github.com/django/django",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/django",
+    "source": "manual"
+  },
+  "dora-rs": {
+    "repositories": [
+      {
+        "label": "dora-rs source repository",
+        "url": "https://github.com/dora-rs/dora",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/dora-rs",
+    "source": "manual"
+  },
+  "Elm Tooling": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/elm-tooling",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/elm-tooling",
+    "source": "manual"
+  },
+  "FLARE": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/mandiant",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/mandiant",
+    "source": "manual"
+  },
+  "Fortran-lang": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/fortran-lang",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/fortran-lang",
+    "source": "manual"
+  },
+  "FOSSology": {
+    "repositories": [
+      {
+        "label": "FOSSology source repository",
+        "url": "https://github.com/fossology/fossology",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/fossology",
+    "source": "manual"
+  },
+  "FOSSology Project": {
+    "repositories": [
+      {
+        "label": "FOSSology Project source repository",
+        "url": "https://github.com/fossology/fossology",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/fossology",
+    "source": "manual"
+  },
+  "GCP Scanner": {
+    "repositories": [
+      {
+        "label": "GCP Scanner source repository",
+        "url": "https://github.com/google/gcp_scanner",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/google",
+    "source": "manual"
+  },
+  "Gemini CLI": {
+    "repositories": [
+      {
+        "label": "Gemini CLI source repository",
+        "url": "https://github.com/google-gemini/gemini-cli",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/google-gemini",
+    "source": "manual"
+  },
+  "GeomScale": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/GeomScale",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/GeomScale",
+    "source": "manual"
+  },
+  "German Center for Open Source AI": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/gc-os-ai",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/gc-os-ai",
+    "source": "manual"
+  },
+  "GitHub": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/github",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/github",
+    "source": "manual"
+  },
+  "GitLab": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://gitlab.com/gitlab-org",
+        "host": "GitLab",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://gitlab.com/gitlab-org",
+    "source": "manual"
+  },
+  "GnuTLS": {
+    "repositories": [
+      {
+        "label": "GnuTLS source repository",
+        "url": "https://gitlab.com/gnutls/gnutls",
+        "host": "GitLab",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://gitlab.com/gnutls",
+    "source": "manual"
+  },
+  "Google DeepMind": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/google-deepmind",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/google-deepmind",
+    "source": "manual"
+  },
+  "Google FHIR SDK": {
+    "repositories": [
+      {
+        "label": "Google FHIR SDK source repository",
+        "url": "https://github.com/ohs-foundation/android-fhir",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/ohs-foundation",
+    "source": "manual"
+  },
+  "gprMax": {
+    "repositories": [
+      {
+        "label": "gprMax source repository",
+        "url": "https://github.com/gprMax/gprMax",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/gprMax",
+    "source": "manual"
+  },
+  "GRAME": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/grame-cncm",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/grame-cncm",
+    "source": "manual"
+  },
+  "GRR Rapid Response": {
+    "repositories": [
+      {
+        "label": "GRR Rapid Response source repository",
+        "url": "https://github.com/google/grr",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/google",
+    "source": "manual"
+  },
+  "Inkscape": {
+    "repositories": [
+      {
+        "label": "Inkscape source repository",
+        "url": "https://gitlab.com/inkscape/inkscape",
+        "host": "GitLab",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://gitlab.com/inkscape",
+    "source": "manual"
+  },
+  "Integrated Ocean Observing System (IOOS)": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/ioos",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/ioos",
+    "source": "manual"
+  },
+  "Internet Health Report": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/InternetHealthReport",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/InternetHealthReport",
+    "source": "manual"
+  },
+  "Invesalius": {
+    "repositories": [
+      {
+        "label": "Invesalius source repository",
+        "url": "https://github.com/invesalius/invesalius3",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/invesalius",
+    "source": "manual"
+  },
+  "IOOS": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/ioos",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/ioos",
+    "source": "manual"
+  },
+  "JabRef": {
+    "repositories": [
+      {
+        "label": "JabRef source repository",
+        "url": "https://github.com/JabRef/jabref",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/JabRef",
+    "source": "manual"
+  },
+  "JabRef e.V.": {
+    "repositories": [
+      {
+        "label": "JabRef e.V. source repository",
+        "url": "https://github.com/JabRef/jabref",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/JabRef",
+    "source": "manual"
+  },
+  "Java PathFinder": {
+    "repositories": [
+      {
+        "label": "Java PathFinder source repository",
+        "url": "https://github.com/javapathfinder/jpf-core",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/javapathfinder",
+    "source": "manual"
+  },
+  "JdeRobot": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/JdeRobot",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/JdeRobot",
+    "source": "manual"
+  },
+  "JdeRobot - Universidad Rey Juan Carlos": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/JdeRobot",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/JdeRobot",
+    "source": "manual"
+  },
+  "Jenkins project": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/jenkinsci",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/jenkinsci",
+    "source": "manual"
+  },
+  "Jitsi": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/jitsi",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/jitsi",
+    "source": "manual"
+  },
+  "Joplin": {
+    "repositories": [
+      {
+        "label": "Joplin source repository",
+        "url": "https://github.com/laurent22/joplin",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/laurent22",
+    "source": "manual"
+  },
+  "JSON Schema": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/json-schema-org",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/json-schema-org",
+    "source": "manual"
+  },
+  "K-9 Mail": {
+    "repositories": [
+      {
+        "label": "K-9 Mail source repository",
+        "url": "https://github.com/thunderbird/thunderbird-android",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/thunderbird",
+    "source": "manual"
+  },
+  "Kapitan": {
+    "repositories": [
+      {
+        "label": "Kapitan source repository",
+        "url": "https://github.com/kapicorp/kapitan",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/kapicorp",
+    "source": "manual"
+  },
+  "Keploy": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/keploy",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/keploy",
+    "source": "manual"
+  },
+  "Konflux": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/konflux-ci",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/konflux-ci",
+    "source": "manual"
+  },
+  "Kornia": {
+    "repositories": [
+      {
+        "label": "Kornia source repository",
+        "url": "https://github.com/kornia/kornia-rs",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/kornia",
+    "source": "manual"
+  },
+  "kro | Kube Resource Orchestrator": {
+    "repositories": [
+      {
+        "label": "kro | Kube Resource Orchestrator source repository",
+        "url": "https://github.com/kubernetes-sigs/kro",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/kubernetes-sigs",
+    "source": "manual"
+  },
+  "KubeVirt": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/kubevirt",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/kubevirt",
+    "source": "manual"
+  },
+  "LabLua": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/labluapucrio",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/labluapucrio",
+    "source": "manual"
+  },
+  "Liquid Galaxy project": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/LiquidGalaxyLAB",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/LiquidGalaxyLAB",
+    "source": "manual"
+  },
+  "Mantis": {
+    "repositories": [
+      {
+        "label": "Mantis source repository",
+        "url": "https://github.com/Netflix/mantis",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/Netflix",
+    "source": "manual"
+  },
+  "MDAnalysis": {
+    "repositories": [
+      {
+        "label": "MDAnalysis source repository",
+        "url": "https://github.com/MDAnalysis/mdanalysis",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/MDAnalysis",
+    "source": "manual"
+  },
+  "MetaCall": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/metacall",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/metacall",
+    "source": "manual"
+  },
+  "Metaflow": {
+    "repositories": [
+      {
+        "label": "Metaflow source repository",
+        "url": "https://github.com/Netflix/metaflow",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/Netflix",
+    "source": "manual"
+  },
+  "Micro Electronics Research Lab - UITU": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/merledu",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/merledu",
+    "source": "manual"
+  },
+  "MIT App Inventor": {
+    "repositories": [
+      {
+        "label": "MIT App Inventor source repository",
+        "url": "https://github.com/mit-cml/appinventor-sources",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/mit-cml",
+    "source": "manual"
+  },
+  "MIT Media Lab": {
+    "repositories": [
+      {
+        "label": "MIT Media Lab source repository",
+        "url": "https://github.com/mit-cml/appinventor-sources",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/mit-cml",
+    "source": "manual"
+  },
+  "Mixxx": {
+    "repositories": [
+      {
+        "label": "Mixxx source repository",
+        "url": "https://github.com/mixxxdj/mixxx",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/mixxxdj",
+    "source": "manual"
+  },
+  "Mixxx DJ Software": {
+    "repositories": [
+      {
+        "label": "Mixxx DJ Software source repository",
+        "url": "https://github.com/mixxxdj/mixxx",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/mixxxdj",
+    "source": "manual"
+  },
+  "MLLAM": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/mllam",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/mllam",
+    "source": "manual"
+  },
+  "MoFA Org": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/mofa-org",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/mofa-org",
+    "source": "manual"
+  },
+  "MoganLab": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/MoganLab",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/MoganLab",
+    "source": "manual"
+  },
+  "National Resource for Network Biology (NRNB)": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/nrnb",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/nrnb",
+    "source": "manual"
+  },
+  "Neovim": {
+    "repositories": [
+      {
+        "label": "Neovim source repository",
+        "url": "https://github.com/neovim/neovim",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/neovim",
+    "source": "manual"
+  },
+  "Neutralinojs": {
+    "repositories": [
+      {
+        "label": "Neutralinojs source repository",
+        "url": "https://github.com/neutralinojs/neutralinojs",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/neutralinojs",
+    "source": "manual"
+  },
+  "NixOS Foundation": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/NixOS",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/NixOS",
+    "source": "manual"
+  },
+  "NumFOCUS": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/numfocus",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/numfocus",
+    "source": "manual"
+  },
+  "omegaUp": {
+    "repositories": [
+      {
+        "label": "omegaUp source repository",
+        "url": "https://github.com/omegaup/omegaup",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/omegaup",
+    "source": "manual"
+  },
+  "omegaUp.com": {
+    "repositories": [
+      {
+        "label": "omegaUp.com source repository",
+        "url": "https://github.com/omegaup/omegaup",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/omegaup",
+    "source": "manual"
+  },
+  "Open HealthCare Network": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/ohcnetwork",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/ohcnetwork",
+    "source": "manual"
+  },
+  "Open Robotics": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/osrf",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/osrf",
+    "source": "manual"
+  },
+  "Open Source Robotics Foundation": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/osrf",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/osrf",
+    "source": "manual"
+  },
+  "OpenCV": {
+    "repositories": [
+      {
+        "label": "OpenCV source repository",
+        "url": "https://github.com/opencv/opencv",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/opencv",
+    "source": "manual"
+  },
+  "openSUSE": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/openSUSE",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/openSUSE",
+    "source": "manual"
+  },
+  "openSUSE Project": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/openSUSE",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/openSUSE",
+    "source": "manual"
+  },
+  "OpenVINO Toolkit": {
+    "repositories": [
+      {
+        "label": "OpenVINO Toolkit source repository",
+        "url": "https://github.com/openvinotoolkit/openvino",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/openvinotoolkit",
+    "source": "manual"
+  },
+  "Oppia Foundation": {
+    "repositories": [
+      {
+        "label": "Oppia Foundation source repository",
+        "url": "https://github.com/oppia/oppia",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/oppia",
+    "source": "manual"
+  },
+  "Organic Maps": {
+    "repositories": [
+      {
+        "label": "Organic Maps source repository",
+        "url": "https://github.com/organicmaps/organicmaps",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/organicmaps",
+    "source": "manual"
+  },
+  "PEcAn Project": {
+    "repositories": [
+      {
+        "label": "PEcAn Project source repository",
+        "url": "https://github.com/PecanProject/pecan",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/PecanProject",
+    "source": "manual"
+  },
+  "Processing Foundation": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/processing",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/processing",
+    "source": "manual"
+  },
+  "Project Mesa": {
+    "repositories": [
+      {
+        "label": "Project Mesa source repository",
+        "url": "https://github.com/mesa/mesa",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/mesa",
+    "source": "manual"
+  },
+  "Prometheus-Operator": {
+    "repositories": [
+      {
+        "label": "Prometheus-Operator source repository",
+        "url": "https://github.com/prometheus-operator/prometheus-operator",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/prometheus-operator",
+    "source": "manual"
+  },
+  "RoboComp": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/robocomp",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/robocomp",
+    "source": "manual"
+  },
+  "rocket.chat": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/RocketChat",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/RocketChat",
+    "source": "manual"
+  },
+  "Rspamd": {
+    "repositories": [
+      {
+        "label": "Rspamd source repository",
+        "url": "https://github.com/rspamd/rspamd",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/rspamd",
+    "source": "manual"
+  },
+  "Ruby": {
+    "repositories": [
+      {
+        "label": "Ruby source (recommended GitHub mirror)",
+        "url": "https://github.com/ruby/ruby",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/ruby",
+    "source": "manual"
+  },
+  "Scala Center": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/scalacenter",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/scalacenter",
+    "source": "manual"
+  },
+  "Shaka Player": {
+    "repositories": [
+      {
+        "label": "Shaka Player source repository",
+        "url": "https://github.com/shaka-project/shaka-player",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/shaka-project",
+    "source": "manual"
+  },
+  "SQLancer": {
+    "repositories": [
+      {
+        "label": "SQLancer source repository",
+        "url": "https://github.com/sqlancer/sqlancer",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/sqlancer",
+    "source": "manual"
+  },
+  "stdlib": {
+    "repositories": [
+      {
+        "label": "stdlib source repository",
+        "url": "https://github.com/stdlib-js/stdlib",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/stdlib-js",
+    "source": "manual"
+  },
+  "Ste||ar group": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/STEllAR-GROUP",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/STEllAR-GROUP",
+    "source": "manual"
+  },
+  "Stichting SU2": {
+    "repositories": [
+      {
+        "label": "Stichting SU2 source repository",
+        "url": "https://github.com/su2code/SU2",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/su2code",
+    "source": "manual"
+  },
+  "strace": {
+    "repositories": [
+      {
+        "label": "strace source repository",
+        "url": "https://github.com/strace/strace",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/strace",
+    "source": "manual"
+  },
+  "Sugar Labs": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/sugarlabs",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/sugarlabs",
+    "source": "manual"
+  },
+  "SymPy": {
+    "repositories": [
+      {
+        "label": "SymPy source repository",
+        "url": "https://github.com/sympy/sympy",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/sympy",
+    "source": "manual"
+  },
+  "Synfig": {
+    "repositories": [
+      {
+        "label": "Synfig source repository",
+        "url": "https://github.com/synfig/synfig",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/synfig",
+    "source": "manual"
+  },
+  "TARDIS RT Collaboration": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/tardis-sn",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/tardis-sn",
+    "source": "manual"
+  },
+  "TARDIS SN": {
+    "repositories": [
+      {
+        "label": "TARDIS SN source repository",
+        "url": "https://github.com/tardis-sn/tardis",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/tardis-sn",
+    "source": "manual"
+  },
+  "TARDIS-SN": {
+    "repositories": [
+      {
+        "label": "TARDIS-SN source repository",
+        "url": "https://github.com/tardis-sn/tardis",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/tardis-sn",
+    "source": "manual"
+  },
+  "TEAMMATES @ National University of Singapore": {
+    "repositories": [
+      {
+        "label": "TEAMMATES @ National University of Singapore source repository",
+        "url": "https://github.com/teammates/teammates",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/teammates",
+    "source": "manual"
+  },
+  "The CGAL Project": {
+    "repositories": [
+      {
+        "label": "The CGAL Project source repository",
+        "url": "https://github.com/CGAL/cgal",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/CGAL",
+    "source": "manual"
+  },
+  "The Java Pathfinder Team": {
+    "repositories": [
+      {
+        "label": "The Java Pathfinder Team source repository",
+        "url": "https://github.com/javapathfinder/jpf-core",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/javapathfinder",
+    "source": "manual"
+  },
+  "The JPF team": {
+    "repositories": [
+      {
+        "label": "The JPF team source repository",
+        "url": "https://github.com/javapathfinder/jpf-core",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/javapathfinder",
+    "source": "manual"
+  },
+  "The Libreswan Project": {
+    "repositories": [
+      {
+        "label": "The Libreswan Project source repository",
+        "url": "https://github.com/libreswan/libreswan",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/libreswan",
+    "source": "manual"
+  },
+  "The P4 Language Consortium": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/p4lang",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/p4lang",
+    "source": "manual"
+  },
+  "The Postgres Operator": {
+    "repositories": [
+      {
+        "label": "The Postgres Operator source repository",
+        "url": "https://github.com/zalando/postgres-operator",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/zalando",
+    "source": "manual"
+  },
+  "The Processing Foundation": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/processing",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/processing",
+    "source": "manual"
+  },
+  "The Rust Foundation": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/rust-lang",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/rust-lang",
+    "source": "manual"
+  },
+  "The STE||AR Group": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/STEllAR-GROUP",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/STEllAR-GROUP",
+    "source": "manual"
+  },
+  "Tiled": {
+    "repositories": [
+      {
+        "label": "Tiled source repository",
+        "url": "https://github.com/mapeditor/tiled",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/mapeditor",
+    "source": "manual"
+  },
+  "Unikraft": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/unikraft",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/unikraft",
+    "source": "manual"
+  },
+  "Uramaki LAB": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/ruxailab",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/ruxailab",
+    "source": "manual"
+  },
+  "Wagtail": {
+    "repositories": [
+      {
+        "label": "Wagtail source repository",
+        "url": "https://github.com/wagtail/wagtail",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/wagtail",
+    "source": "manual"
+  },
+  "Waycrate": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/Waycrate",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/Waycrate",
+    "source": "manual"
+  },
+  "Xi Editor": {
+    "repositories": [
+      {
+        "label": "Xi Editor source repository",
+        "url": "https://github.com/xi-editor/xi-editor",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/xi-editor",
+    "source": "manual"
+  },
+  "Xi Editor Project": {
+    "repositories": [
+      {
+        "label": "Xi Editor Project source repository",
+        "url": "https://github.com/xi-editor/xi-editor",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/xi-editor",
+    "source": "manual"
   }
 }
