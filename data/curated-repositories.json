@@ -2030,5 +2030,31 @@
     ],
     "organizationProfile": "https://github.com/frescobaldi",
     "source": "manual"
+  },
+  "Boost C++ Libraries": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/boostorg",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/boostorg",
+    "source": "manual"
+  },
+  "BeeWare Project": {
+    "repositories": [
+      {
+        "label": "Official repositories",
+        "url": "https://github.com/beeware",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/beeware",
+    "source": "manual"
   }
 }
