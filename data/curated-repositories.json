@@ -2004,5 +2004,31 @@
     ],
     "organizationProfile": "https://github.com/QubesOS",
     "source": "manual"
+  },
+  "LuaRocks": {
+    "repositories": [
+      {
+        "label": "LuaRocks source repository",
+        "url": "https://github.com/luarocks/luarocks",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/luarocks",
+    "source": "manual"
+  },
+  "Frescobaldi": {
+    "repositories": [
+      {
+        "label": "Frescobaldi source repository",
+        "url": "https://github.com/frescobaldi/frescobaldi",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/frescobaldi",
+    "source": "manual"
   }
 }
