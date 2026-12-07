@@ -1822,5 +1822,31 @@
     ],
     "organizationProfile": "https://github.com/react-native-elements",
     "source": "manual"
+  },
+  "MediaPipe": {
+    "repositories": [
+      {
+        "label": "MediaPipe source repository",
+        "url": "https://github.com/google-ai-edge/mediapipe",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/google-ai-edge",
+    "source": "manual"
+  },
+  "Point Cloud Library": {
+    "repositories": [
+      {
+        "label": "Point Cloud Library source repository",
+        "url": "https://github.com/PointCloudLibrary/pcl",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "organizationProfile": "https://github.com/PointCloudLibrary",
+    "source": "manual"
   }
 }
