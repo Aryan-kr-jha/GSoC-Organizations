@@ -5410,5 +5410,18 @@
     ],
     "organizationProfile": "https://github.com/zulip",
     "source": "manual"
+  },
+  "BioJS": {
+    "repositories": [
+      {
+        "label": "Official BioJS repositories",
+        "url": "https://github.com/biojs",
+        "host": "GitHub",
+        "verified": true,
+        "lastChecked": "2026-12-08"
+      }
+    ],
+    "organizationProfile": "https://github.com/biojs",
+    "source": "manual"
   }
 }
